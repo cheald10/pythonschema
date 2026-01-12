@@ -1,0 +1,11 @@
+# Users table (extend Django User model)
+- id (PK)
+- username (unique)
+- email (unique)
+- first_name
+- last_name
+- password (hashed)
+- user_type (default: 'player')
+- is_active (default: True)
+- date_joined
+- email_verified (default: False)
